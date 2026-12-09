@@ -2,10 +2,9 @@
 GitHub repository description (201 characters): A Python-led Parkinson’s voice analytics project covering audio quality checks, acoustic feature extraction, statistical testing, ML/CNN experiments, SQLite, R checks, and a Power BI dashboard preview.
 A reproducible, Python-first audio analytics project that audits voice recordings, extracts acoustic features, compares statistical patterns, evaluates classical machine-learning models and an exploratory CNN, and prepares SQL, R, and Power BI hand-offs.
 Dataset and attribution
-- Dataset: Parkinson’s Voice Dataset on Kaggle:https://www.kaggle.com/datasets/ucimachinelearning/parkinsons-voice-dataset?utm_source=chatgpt.com
+- Dataset: Parkinson’s Voice Dataset on Kaggle : https://www.kaggle.com/datasets/ucimachinelearning/parkinsons-voice-dataset?utm_source=chatgpt.com
 - Kaggle uploader/publisher shown on the dataset page: UCI Machine Learning (@ucimachinelearning)
 - Source folders: Healthy and Parkinsons
-- Kaggle page licence: CC0: Public Domain (check the dataset page for the current licence and terms before reuse).
 The source archive contains 1,134 WAV files (574 Healthy and 560 Parkinsons). A SHA-256 audit identified 567 byte-identical duplicate copies. After retaining one copy per unique hash, the analysis contains 567 unique audio contents: 287 Healthy and 280 Parkinsons. The original audio is not redistributed in this repository; download it from the Kaggle source above.
 Project workflow
 1. Import and audit: inventory WAV files; inspect sample rate, channels, duration, signal integrity and class-folder counts.
